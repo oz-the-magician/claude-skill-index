@@ -1,0 +1,28 @@
+id: papercraft
+name: Papercraft
+skill: papercraft
+author: Shikhar
+source: https://github.com/xikhar/papercraft
+license: MIT
+license_caveat: false
+tags:
+- style
+- game2d
+- web
+- video
+where: desktop
+needs:
+- node
+- ffmpeg
+load: 2
+checked: 02.12.2026
+summary:
+  ru: 'Стиль бумажной pop-up книжки для игр, сцен, страниц и роликов на three.js: картон на петлях, мягкие цветные тени, tilt-shift. Снимает кадры и Reels.'
+  en: 'Pop-up papercraft style for three.js games, scenes, pages and videos: cardstock on hinges, soft tinted shadows, tilt-shift. Renders stills and Reels.'
+prompt:
+  ru: 'Сделай в стиле papercraft мини-игру: машинка едет по бумажному горному серпантину на рассвете, и сними вертикальный ролик 9:16.'
+  en: 'Make a papercraft mini-game: a car drives a paper mountain road at dawn, and render a vertical 9:16 clip.'
+note:
+  ru: 'Без ключей и сети. Для кадров и роликов нужны браузер Chrome и ffmpeg на компьютере. Архив 5,7 МБ, в основном галерея-образец.'
+  en: 'No keys or network. Stills and clips need Chrome and ffmpeg on the machine. The archive is 5.7 MB, mostly the reference gallery.'
+pairs: Hairline, Canvas Design, Remotion
