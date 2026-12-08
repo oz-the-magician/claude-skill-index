@@ -1,0 +1,26 @@
+id: gsap-react
+name: GSAP React
+skill: gsap-react
+author: GreenSock
+source: https://github.com/greensock/gsap-skills
+license: MIT
+license_caveat: false
+tags:
+- motion
+- web
+- engineering
+where: web
+needs:
+- text
+load: 0
+checked: 08.12.2026
+summary:
+  ru: 'GSAP в React и Next.js: хук useGSAP, ссылки на элементы, правильная очистка.'
+  en: 'GSAP in React and Next.js: the useGSAP hook, refs and proper cleanup.'
+prompt:
+  ru: Добавь в React-компонент анимацию появления так, чтобы она не дублировалась при перерисовке.
+  en: Add an enter animation to a React component that does not double up on re-render.
+note:
+  ru: Только инструкции, без скриптов и сети. Официальный набор GSAP из восьми частей, ставить лучше все вместе. Сама библиотека GSAP бесплатна, включая все плагины.
+  en: Instructions only, no scripts or network. Official eight-part GSAP set; install them together. The GSAP library itself is free, plugins included.
+pairs: GSAP Core

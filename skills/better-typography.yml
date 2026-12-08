@@ -1,0 +1,26 @@
+id: better-typography
+name: Better Typography
+skill: better-typography
+author: Jakub Krehel
+source: https://github.com/jakubkrehel/skills
+license: MIT
+license_caveat: false
+tags:
+- ui
+- style
+- text
+where: web
+needs:
+- text
+load: 0
+checked: 06.12.2026
+summary:
+  ru: Шкала размеров, интервалы, шрифтовые возможности, переносы, обрезка текста и пунктуация в интерфейсе.
+  en: Type scale, spacing, font features, wrapping, truncation and punctuation in the interface.
+prompt:
+  ru: 'Проверь типографику страницы кейса: шкалу, интерлиньяж, висячие предлоги и цифры в таблице.'
+  en: 'Check the case page typography: scale, line height, wrapping and tabular figures.'
+note:
+  ru: Только инструкции, без скриптов и сети. Набор better-* ссылается друг на друга, ставить лучше все восемь.
+  en: Instructions only, no scripts or network. The better-* set cross-references itself, so install all eight.
+pairs: Better Interface, Better Layout, Humanizer

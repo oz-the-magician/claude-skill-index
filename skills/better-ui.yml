@@ -1,0 +1,25 @@
+id: better-ui
+name: Better UI
+skill: better-ui
+author: Jakub Krehel
+source: https://github.com/jakubkrehel/skills
+license: MIT
+license_caveat: false
+tags:
+- ui
+- style
+where: web
+needs:
+- text
+load: 0
+checked: 06.12.2026
+summary:
+  ru: 'Доводка поверхностей и иконок с точными значениями: скругления вложенных блоков, оптическое выравнивание, тени вместо рамок, состояния иконок.'
+  en: 'Polishes surfaces and icons with exact values: nested radii, optical alignment, shadows instead of borders, icon states.'
+prompt:
+  ru: 'Пройдись better-ui по карточкам портфолио: скругления, тени и выравнивание иконок.'
+  en: 'Run better-ui over my portfolio cards: radii, shadows and icon alignment.'
+note:
+  ru: Только инструкции, без скриптов и сети. Набор better-* ссылается друг на друга, ставить лучше все восемь.
+  en: Instructions only, no scripts or network. The better-* set cross-references itself, so install all eight.
+pairs: Better Interface, Better Colors, Impeccable

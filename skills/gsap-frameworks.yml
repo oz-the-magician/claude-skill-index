@@ -1,0 +1,26 @@
+id: gsap-frameworks
+name: GSAP Frameworks
+skill: gsap-frameworks
+author: GreenSock
+source: https://github.com/greensock/gsap-skills
+license: MIT
+license_caveat: false
+tags:
+- motion
+- web
+- engineering
+where: web
+needs:
+- text
+load: 0
+checked: 08.12.2026
+summary:
+  ru: 'GSAP во Vue, Nuxt, Svelte и других фреймворках: жизненный цикл, область селекторов, очистка.'
+  en: 'GSAP in Vue, Nuxt, Svelte and other frameworks: lifecycle, selector scope and cleanup.'
+prompt:
+  ru: Подключи анимацию появления блоков во Vue-странице с очисткой при уходе.
+  en: Wire block enter animations into a Vue page with cleanup on leave.
+note:
+  ru: Только инструкции, без скриптов и сети. Официальный набор GSAP из восьми частей, ставить лучше все вместе. Сама библиотека GSAP бесплатна, включая все плагины.
+  en: Instructions only, no scripts or network. Official eight-part GSAP set; install them together. The GSAP library itself is free, plugins included.
+pairs: GSAP Core

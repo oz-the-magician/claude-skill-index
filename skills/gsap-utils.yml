@@ -1,0 +1,25 @@
+id: gsap-utils
+name: GSAP Utils
+skill: gsap-utils
+author: GreenSock
+source: https://github.com/greensock/gsap-skills
+license: MIT
+license_caveat: false
+tags:
+- motion
+- web
+where: web
+needs:
+- text
+load: 0
+checked: 08.12.2026
+summary:
+  ru: 'Утилиты gsap.utils: clamp, mapRange, interpolate, random, snap, wrap и другие помощники.'
+  en: 'gsap.utils helpers: clamp, mapRange, interpolate, random, snap, wrap and more.'
+prompt:
+  ru: Сделай, чтобы иконки следовали за курсором с ограничением и привязкой к сетке.
+  en: Make icons follow the cursor with clamping and grid snapping.
+note:
+  ru: Только инструкции, без скриптов и сети. Официальный набор GSAP из восьми частей, ставить лучше все вместе. Сама библиотека GSAP бесплатна, включая все плагины.
+  en: Instructions only, no scripts or network. Official eight-part GSAP set; install them together. The GSAP library itself is free, plugins included.
+pairs: GSAP Core

@@ -1,0 +1,26 @@
+id: gsap-performance
+name: GSAP Performance
+skill: gsap-performance
+author: GreenSock
+source: https://github.com/greensock/gsap-skills
+license: MIT
+license_caveat: false
+tags:
+- motion
+- web
+- engineering
+where: web
+needs:
+- text
+load: 0
+checked: 08.12.2026
+summary:
+  ru: 'Плавность анимаций: трансформации вместо раскладки, пакетная обработка, will-change, борьба с рывками.'
+  en: 'Smooth animation: transforms over layout, batching, will-change and fixing jank.'
+prompt:
+  ru: Найди, почему анимация на мобильном дёргается, и исправь.
+  en: Find why the animation stutters on mobile and fix it.
+note:
+  ru: Только инструкции, без скриптов и сети. Официальный набор GSAP из восьми частей, ставить лучше все вместе. Сама библиотека GSAP бесплатна, включая все плагины.
+  en: Instructions only, no scripts or network. Official eight-part GSAP set; install them together. The GSAP library itself is free, plugins included.
+pairs: GSAP Core, Better Motion

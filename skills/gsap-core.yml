@@ -1,0 +1,25 @@
+id: gsap-core
+name: GSAP Core
+skill: gsap-core
+author: GreenSock
+source: https://github.com/greensock/gsap-skills
+license: MIT
+license_caveat: false
+tags:
+- motion
+- web
+where: web
+needs:
+- text
+load: 0
+checked: 08.12.2026
+summary:
+  ru: 'Основа GSAP: твины to/from/fromTo, кривые, длительности, stagger, адаптивность и уважение к reduced motion.'
+  en: 'GSAP basics: to/from/fromTo tweens, easing, duration, stagger, responsive setups and reduced motion.'
+prompt:
+  ru: Анимируй карточки на главной с лёгким каскадом и отключением для reduced motion.
+  en: Animate the home page cards with a light stagger and a reduced-motion fallback.
+note:
+  ru: Только инструкции, без скриптов и сети. Официальный набор GSAP из восьми частей, ставить лучше все вместе. Сама библиотека GSAP бесплатна, включая все плагины.
+  en: Instructions only, no scripts or network. Official eight-part GSAP set; install them together. The GSAP library itself is free, plugins included.
+pairs: GSAP Timeline, GSAP ScrollTrigger, Better Motion

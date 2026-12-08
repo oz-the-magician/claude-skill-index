@@ -1,0 +1,25 @@
+id: better-accessibility
+name: Better Accessibility
+skill: better-accessibility
+author: Jakub Krehel
+source: https://github.com/jakubkrehel/skills
+license: MIT
+license_caveat: false
+tags:
+- ui
+- web
+where: web
+needs:
+- text
+load: 0
+checked: 06.12.2026
+summary:
+  ru: Клавиатура и фокус, ARIA, понятные названия, формы, экранные читалки, анимация и зум по стандарту WCAG 2.2.
+  en: Keyboard and focus, ARIA, accessible names, forms, screen readers, motion and zoom against WCAG 2.2.
+prompt:
+  ru: Проверь форму заявки на клавиатуре и с экранной читалкой и почини проблемы.
+  en: Check the request form with keyboard and a screen reader and fix the issues.
+note:
+  ru: Только инструкции, без скриптов и сети. Набор better-* ссылается друг на друга, ставить лучше все восемь.
+  en: Instructions only, no scripts or network. The better-* set cross-references itself, so install all eight.
+pairs: Better Interface, Better Colors, Click-Path Audit

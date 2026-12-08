@@ -1,0 +1,25 @@
+id: lenis
+name: Lenis
+skill: lenis
+author: Darkroom Engineering
+source: https://github.com/darkroomengineering/lenis
+license: MIT
+license_caveat: false
+tags:
+- motion
+- web
+where: web
+needs:
+- text
+load: 0
+checked: 08.12.2026
+summary:
+  ru: 'Плавный скролл от авторов Lenis: настройка, связка с ScrollTrigger и WebGL, закрепление, якоря, переходы страниц и reduced motion.'
+  en: 'Smooth scroll from the Lenis authors: setup, ScrollTrigger and WebGL sync, pinning, anchors, page transitions and reduced motion.'
+prompt:
+  ru: Подключи плавный скролл на лендинг и синхронизируй его с анимациями ScrollTrigger.
+  en: Add smooth scroll to the landing page and sync it with ScrollTrigger animations.
+note:
+  ru: Только инструкции, без скриптов и сети. Официальный скилл авторов библиотеки.
+  en: Instructions only, no scripts or network. Official skill from the library authors.
+pairs: GSAP ScrollTrigger, GSAP Core

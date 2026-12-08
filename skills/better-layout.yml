@@ -1,0 +1,25 @@
+id: better-layout
+name: Better Layout
+skill: better-layout
+author: Jakub Krehel
+source: https://github.com/jakubkrehel/skills
+license: MIT
+license_caveat: false
+tags:
+- ui
+- web
+where: web
+needs:
+- text
+load: 0
+checked: 06.12.2026
+summary:
+  ru: Группировка, выравнивание, порядок чтения, адаптивность и запас места под переводы, чтобы макет выдерживал ресайз и локализацию.
+  en: Grouping, alignment, reading order, responsive structure and room for translations, so layouts survive resizing and localisation.
+prompt:
+  ru: Проверь, как экран каталога держится на телефоне и с чешскими подписями.
+  en: Check how the catalogue screen holds up on a phone and with Czech labels.
+note:
+  ru: Только инструкции, без скриптов и сети. Набор better-* ссылается друг на друга, ставить лучше все восемь.
+  en: Instructions only, no scripts or network. The better-* set cross-references itself, so install all eight.
+pairs: Better Interface, Better Typography, Frontend Design

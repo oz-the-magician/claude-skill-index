@@ -1,0 +1,25 @@
+id: gsap-timeline
+name: GSAP Timeline
+skill: gsap-timeline
+author: GreenSock
+source: https://github.com/greensock/gsap-skills
+license: MIT
+license_caveat: false
+tags:
+- motion
+- web
+where: web
+needs:
+- text
+load: 0
+checked: 08.12.2026
+summary:
+  ru: 'Таймлайны GSAP: последовательности, перекрытия, вложенные сцены и управление проигрыванием.'
+  en: 'GSAP timelines: sequencing, overlaps, nested scenes and playback control.'
+prompt:
+  ru: 'Собери интро сайта как одну сцену: логотип, заголовок, потом кнопки с перекрытием.'
+  en: 'Build the site intro as one sequence: logo, headline, then buttons with overlap.'
+note:
+  ru: Только инструкции, без скриптов и сети. Официальный набор GSAP из восьми частей, ставить лучше все вместе. Сама библиотека GSAP бесплатна, включая все плагины.
+  en: Instructions only, no scripts or network. Official eight-part GSAP set; install them together. The GSAP library itself is free, plugins included.
+pairs: GSAP Core, GSAP ScrollTrigger

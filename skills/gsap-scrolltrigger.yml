@@ -1,0 +1,25 @@
+id: gsap-scrolltrigger
+name: GSAP ScrollTrigger
+skill: gsap-scrolltrigger
+author: GreenSock
+source: https://github.com/greensock/gsap-skills
+license: MIT
+license_caveat: false
+tags:
+- motion
+- web
+where: web
+needs:
+- text
+load: 0
+checked: 08.12.2026
+summary:
+  ru: 'Анимация от скролла: закрепление секций, привязка к прокрутке, параллакс, точки срабатывания.'
+  en: 'Scroll-driven animation: pinned sections, scrub, parallax and trigger points.'
+prompt:
+  ru: Закрепи секцию с продуктом и прокручивай внутри неё три шага рассказа.
+  en: Pin the product section and scroll three story steps inside it.
+note:
+  ru: Только инструкции, без скриптов и сети. Официальный набор GSAP из восьми частей, ставить лучше все вместе. Сама библиотека GSAP бесплатна, включая все плагины.
+  en: Instructions only, no scripts or network. Official eight-part GSAP set; install them together. The GSAP library itself is free, plugins included.
+pairs: Lenis, GSAP Timeline

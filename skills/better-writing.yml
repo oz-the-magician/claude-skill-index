@@ -1,0 +1,25 @@
+id: better-writing
+name: Better Writing
+skill: better-writing
+author: Jakub Krehel
+source: https://github.com/jakubkrehel/skills
+license: MIT
+license_caveat: false
+tags:
+- text
+- ui
+where: web
+needs:
+- text
+load: 0
+checked: 06.12.2026
+summary:
+  ru: 'Тексты интерфейса: подписи, ошибки, пустые экраны и подтверждения в голосе продукта, с понятным следующим шагом.'
+  en: 'Interface copy: labels, errors, empty states and confirmations in the product''s voice, with a clear next step.'
+prompt:
+  ru: Перепиши сообщения об ошибках и пустые состояния в Leafline коротко и по делу.
+  en: Rewrite the error messages and empty states in Leafline, short and useful.
+note:
+  ru: Только инструкции, без скриптов и сети. Набор better-* ссылается друг на друга, ставить лучше все восемь.
+  en: Instructions only, no scripts or network. The better-* set cross-references itself, so install all eight.
+pairs: Humanizer, Better Interface, UUPM Brand
