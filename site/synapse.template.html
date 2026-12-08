@@ -189,7 +189,7 @@ const cam={yaw:.6,pitch:-.28,dist:1000,tx:0,ty:0,tz:0,gx:0,gy:0,gz:0,gd:1000};
 let lastUser=0;
 function hubSphere(){const n=usedTags.length,ga=Math.PI*(3-Math.sqrt(5));usedTags.forEach((t,i)=>{const y=1-(i+.5)/n*2,r=Math.sqrt(1-y*y),a=i*ga;const h=byId["tag:"+t];h.x=Math.cos(a)*r*SPH*1.25;h.y=y*SPH;h.z=Math.sin(a)*r*SPH*1.25})}
 hubSphere();
-nodes.forEach(n=>{if(!n.hub){const h=byId["tag:"+n.s.tags[0]],u=hash(n.id+"u")*2-1,a=hash(n.id+"a")*Math.PI*2,r=CL*Math.cbrt(hash(n.id+"r")+.05);n.x=h.x+Math.cos(a)*Math.sqrt(1-u*u)*r;n.y=h.y+u*r;n.z=h.z+Math.sin(a)*Math.sqrt(1-u*u)*r;n.vz=0}});
+nodes.forEach(n=>{if(!n.hub){const hs=n.s.tags.map(t=>byId["tag:"+t]),w=hs.length+1,h={x:(hs[0].x+hs.reduce((s,q)=>s+q.x,0))/w,y:(hs[0].y+hs.reduce((s,q)=>s+q.y,0))/w,z:(hs[0].z+hs.reduce((s,q)=>s+q.z,0))/w},u=hash(n.id+"u")*2-1,a=hash(n.id+"a")*Math.PI*2,r=CL*Math.cbrt(hash(n.id+"r")+.05);n.x=h.x+Math.cos(a)*Math.sqrt(1-u*u)*r;n.y=h.y+u*r;n.z=h.z+Math.sin(a)*Math.sqrt(1-u*u)*r;n.vz=0}});
 function resize(){DPR=Math.min(2,devicePixelRatio||1);W=innerWidth;H=innerHeight;cv.width=W*DPR;cv.height=H*DPR;cv.style.width=W+"px";cv.style.height=H+"px";FOC=Math.min(W,H)*.95;kick()}
 let alpha=1;function kick(){alpha=1}
 function tick(){
@@ -197,7 +197,7 @@ function tick(){
  for(let i=0;i<nodes.length;i++){const a=nodes[i];if(a.hub)continue;
   for(let j=0;j<nodes.length;j++){if(i===j)continue;const b=nodes[j];let dx=a.x-b.x,dy=a.y-b.y,dz=a.z-b.z,d2=dx*dx+dy*dy+dz*dz+.01;const rep=(b.hub?6000:3200)*SP*SP*SP/d2;const d=Math.sqrt(d2);a.vx+=dx/d*rep*alpha;a.vy+=dy/d*rep*alpha;a.vz+=dz/d*rep*alpha}
   }
- links.forEach(l=>{const a=l.a,b=l.b;const dx=b.x-a.x,dy=b.y-a.y,dz=b.z-a.z,d=Math.hypot(dx,dy,dz)||1;const main=l.kind==="tag"&&!l.a.hub&&l.a.s.tags[0]===l.b.tag;const L=l.kind==="pair"?130*SP:main?CL*.55:SPH*.9,k=l.kind==="pair"?0.02:main?0.03:0.002;const f=(d-L)*k*alpha;
+ links.forEach(l=>{const a=l.a,b=l.b;const dx=b.x-a.x,dy=b.y-a.y,dz=b.z-a.z,d=Math.hypot(dx,dy,dz)||1;const main=l.kind==="tag";const L=l.kind==="pair"?130*SP:CL*.55,k=l.kind==="pair"?0.02:0.03*(l.a.s.tags[0]===l.b.tag?2:1)/(l.a.s.tags.length+1);const f=(d-L)*k*alpha;
   if(!a.hub){a.vx+=dx/d*f;a.vy+=dy/d*f;a.vz+=dz/d*f}if(!b.hub){b.vx-=dx/d*f;b.vy-=dy/d*f;b.vz-=dz/d*f}});
  nodes.forEach(n=>{if(n.hub)return;n.vx*=0.82;n.vy*=0.82;n.vz*=0.82;n.x+=n.vx;n.y+=n.vy;n.z+=n.vz});
 }
